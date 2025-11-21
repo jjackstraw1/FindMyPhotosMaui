@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="FindMyPhotosMaui.Pages.AboutPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:vm="clr-namespace:FindMyPhotosMaui.ViewModels"
+    Title="AboutPage"
+    Shell.NavBarIsVisible="False"
+    x:DataType="vm:AboutViewModel">
+
+    <!-- Set BindingContext using ContentPage.BindingContext property element syntax -->
+    <ContentPage.BindingContext>
+        <vm:AboutViewModel />
+    </ContentPage.BindingContext>
+
+    <VerticalStackLayout Margin="10,0,10,0">
+        <Label Style="{StaticResource Headline}" Text="Name" />
+        <Label Style="{StaticResource SubHeadline}" Text="{Binding DeviceName}" />
+
+        <Label Style="{StaticResource Headline}" Text="Platform" />
+        <Label Style="{StaticResource SubHeadline}" Text="{Binding Platform}" />
+
+        <Label Style="{StaticResource Headline}" Text="Version" />
+        <Label Style="{StaticResource SubHeadline}" Text="{Binding VersionNumber}" />
+
+        <Label Style="{StaticResource Headline}" Text="Device Type" />
+        <Label Style="{StaticResource SubHeadline}" Text="{Binding DeviceType}" />
+    </VerticalStackLayout>
+</ContentPage>

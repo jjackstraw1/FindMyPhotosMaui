@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FindMyPhotosMaui.Pages.Registration"
+             Title="Registration">
+        <VerticalStackLayout Spacing="25" Padding="30" VerticalOptions="Center">
+
+            <Image Source="signup_icon.png"
+                   HeightRequest="150"
+                   HorizontalOptions="Center" />
+
+            <Label Text="Create Account"
+                   FontSize="32"
+                   HorizontalTextAlignment="Center" />
+
+            <Entry x:Name="NameEntry"
+                   Placeholder="Full Name"
+                   ClearButtonVisibility="WhileEditing" />
+
+            <Entry x:Name="EmailEntry"
+                   Placeholder="Email"
+                   Keyboard="Email"
+                   ClearButtonVisibility="WhileEditing" />
+
+            <Entry x:Name="PasswordEntry"
+                   Placeholder="Password"
+                   IsPassword="True"
+                   ClearButtonVisibility="WhileEditing" />
+
+            <Entry x:Name="ConfirmPasswordEntry"
+                   Placeholder="Confirm Password"
+                   IsPassword="True"
+                   ClearButtonVisibility="WhileEditing" />
+
+            <Button Text="Register"
+                    HeightRequest="50"
+                    BackgroundColor="#28A745"
+                    TextColor="White"
+                    CornerRadius="10"
+                    Clicked="OnRegisterClicked" />
+
+            <Label HorizontalOptions="Center">
+                <Label.FormattedText>
+                    <FormattedString>
+                        <Span Text="Already have an account? " />
+                    <Span Text="Login"
+                              TextDecorations="Underline"
+                              TextColor="#28A745" />
+                    <!-- GestureRecognizers="{x:Static local:NavigateToLoginCommand}" /> -->
+                    </FormattedString>
+                </Label.FormattedText>
+            </Label>
+
+    </VerticalStackLayout>
+</ContentPage>
